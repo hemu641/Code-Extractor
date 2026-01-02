@@ -1,0 +1,5 @@
+{
+  "name": "软著代码整理工具 (Soft Copyright Code Extractor)",
+  "description": "专业用于中国软件著作权申请的代码提取与整理工具。支持上传项目源码压缩包，自动过滤第三方库与无关文件，保留注释，并按规范生成前30页与后30页的汇总文档。",
+  "requestFramePermissions": []
+}
